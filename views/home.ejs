@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Hello, EJS!</h1>
+  <h2>Hi there, <%= user.name %>!</h2>
+  <h3>My favorite color is, <%= user.color %>!</h3>
+  <p>I hate, <%= user.food %>!</p>
+  <h1>My grade is <%= user.grade %></h1>
+
+  <% if (user.grade > 3.0) { %>
+    <h1>You're passing!<h1>
+  <%  } else { %>
+    <p>you need to study harder</p>
+  <% } %>
+
+   <% if (user.age > 21) { %>
+    <h1>Let's party<h1>
+  <%  } else { %>
+    <p>go roller skating</p>
+  <% } %>
+
+</body>
+</html>
