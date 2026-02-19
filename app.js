@@ -14,7 +14,9 @@ app.get('/', (req,res) => {
     color: "blue",
     food: "pizza",
     grade: 2.5,
-    age: 25
+    age: 25,
+    hobbies: ['gaming', 'gym', 'eating'],
+    classes: ['sdev301', 'sdev305', 'eng335']
   }
   res.render('home', {user});
 });

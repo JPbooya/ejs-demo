@@ -24,5 +24,21 @@
     <p>go roller skating</p>
   <% } %>
 
+  <h4>Hobbies</h4>
+  <ul>
+  <% user.hobbies.forEach(hobby => { %> 
+    <li><%= hobby %></li>
+    <% }) %>
+  </ul>
+
+  <h4>Classes</h4>
+  <ol>
+  <% user.classes.forEach(classes => { %> 
+    <li><%= classes %></li>
+    <% }) %>
+  </ol>
+
+  <p>testing</p>
+
 </body>
 </html>
